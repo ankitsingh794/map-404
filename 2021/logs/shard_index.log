@@ -1,0 +1,40 @@
+[2026-10-08 00:00:00] AUDIT [Y2021/cache] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 00:03:17] INFO  [Y2021/sync] skipping deprecated legacy hook
+[2026-10-08 00:06:34] AUDIT [Y2021/daemon] rotated ephemeral session salt
+[2026-10-08 00:09:51] WARN  [Y2021/cache] skipping deprecated legacy hook
+[2026-10-08 00:12:08] INFO  [Y2021/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 00:15:25] INFO  [Y2021/daemon] garbage collector freed 412 pages
+[2026-10-08 00:18:42] INFO  [Y2021/sync] checksum mismatch on chunk 956 -> fallback 4e4f4f4220446f6e
+[2026-10-08 00:21:59] DEBUG [Y2021/sync] garbage collector freed 412 pages
+[2026-10-08 00:24:16] AUDIT [Y2021/worker] rotated ephemeral session salt
+[2026-10-08 00:27:33] TRACE [Y2021/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 00:30:50] DEBUG [Y2021/sync] skipping deprecated legacy hook
+[2026-10-08 00:33:07] TRACE [Y2021/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 01:36:24] TRACE [Y2021/sync] garbage collector freed 412 pages
+[2026-10-08 01:39:41] DEBUG [Y2021/cache] heartbeat ack latency=14ms
+[2026-10-08 01:42:58] INFO  [Y2021/net] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 01:45:15] DEBUG [Y2021/net] decoy_blob=68067a67ccb4b9db37a1 [CRC_FAIL]
+[2026-10-08 01:48:32] TRACE [Y2021/worker] garbage collector freed 412 pages
+[2026-10-08 01:51:49] INFO  [Y2021/cache] checksum mismatch on chunk 956 -> fallback 4e4f4f4220446f6e
+[2026-10-08 01:54:06] INFO  [Y2021/auth] skipping deprecated legacy hook
+[2026-10-08 01:57:23] DEBUG [Y2021/auth] decoy_blob=68067a67ccb4b9db37a1 [CRC_FAIL]
+[2026-10-08 01:00:40] TRACE [Y2021/cache] decoy_blob=68067a67ccb4b9db37a1 [CRC_FAIL]
+[2026-10-08 01:03:57] DEBUG [Y2021/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 01:06:14] AUDIT [Y2021/sync] garbage collector freed 412 pages
+[2026-10-08 01:09:31] INFO  [Y2021/worker] heartbeat ack latency=14ms
+[2026-10-08 02:12:48] TRACE [Y2021/cache] rotated ephemeral session salt
+[2026-10-08 02:15:05] INFO  [Y2021/daemon] checksum mismatch on chunk 956 -> fallback 4e4f4f4220446f6e
+[2026-10-08 02:18:22] TRACE [Y2021/worker] checksum mismatch on chunk 956 -> fallback 4e4f4f4220446f6e
+[2026-10-08 02:21:39] INFO  [Y2021/auth] decoy_blob=68067a67ccb4b9db37a1 [CRC_FAIL]
+[2026-10-08 02:24:56] DEBUG [Y2021/worker] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 02:27:13] DEBUG [Y2021/daemon] checksum mismatch on chunk 956 -> fallback 4e4f4f4220446f6e
+[2026-10-08 02:30:30] INFO  [Y2021/worker] rotated ephemeral session salt
+[2026-10-08 02:33:47] AUDIT [Y2021/kernel] garbage collector freed 412 pages
+[2026-10-08 02:36:04] INFO  [Y2021/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 02:39:21] INFO  [Y2021/kernel] heartbeat ack latency=14ms
+[2026-10-08 02:42:38] TRACE [Y2021/worker] heartbeat ack latency=14ms
+[2026-10-08 02:45:55] AUDIT [Y2021/cron] skipping deprecated legacy hook
+[2026-10-08 03:48:12] WARN  [Y2021/net] garbage collector freed 412 pages
+[2026-10-08 03:51:29] AUDIT [Y2021/cache] rotated ephemeral session salt
+[2026-10-08 03:54:46] DEBUG [Y2021/cron] rotated ephemeral session salt
+[2026-10-08 03:57:03] AUDIT [Y2021/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
